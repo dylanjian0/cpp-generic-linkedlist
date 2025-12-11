@@ -1,0 +1,36 @@
+Lab 6 Template Test
+
+=== Testing LinkedList<int> ===
+Testing add():
+After adding 10, 20, 30: [30,20,10]
+
+Testing insertAt():
+After insertAt(1, 25): [30,25,20,10]
+After insertAt(0, 40): [40,30,25,20,10]
+
+Testing findVal():
+Finding 20: Found
+Finding 99: Not found
+
+Testing copy constructor:
+Original list: [40,30,25,20,10]
+Copied list: [40,30,25,20,10]
+
+Testing removeAll():
+After removeAll(): []
+
+=== Testing LinkedList<string> ===
+Testing add():
+After adding 'world', 'hello': [hello,world]
+
+Testing insertAt():
+After insertAt(1, 'beautiful'): [hello,beautiful,world]
+
+Testing findVal():
+Finding 'hello': Found
+Finding 'test': Not found
+
+Testing printList():
+String list: [hello,beautiful,world]
+
+All tests completed successfully!
